@@ -28,7 +28,7 @@ RUN echo 'deb http://archive.debian.org/debian buster main contrib non-free' > /
 	libopenal-dev:arm64 \
 	libpng-dev:arm64 \
         libfreetype6-dev:arm64 \
-	nano vim git curl wget unzip cmake \
+	nano vim git curl wget unzip cmake ninja-build \
   && rm -rf /var/lib/apt/lists/*
 
 #	and libgles-dev:arm64 someday
